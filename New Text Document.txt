@@ -1,0 +1,32 @@
+
+python -m venv venv
+
+venv\Scripts\activate
+
+pip install PyOpenGL PyOpenGL_accelerate numpy glfw pygame
+pip install freeglut # optional for GLUT
+
+pip install PyOpenGL PyOpenGL_accelerate pygame
+
+pip install PyOpenGL PyOpenGL_accelerate
+
+pip install pygame
+
+
+cd "C:\Users\HP\Desktop\Our Game Project"
+
+python -m pip list
+
+venv\Scripts\python.exe -m pip install PyOpenGL PyOpenGL_accelerate
+
+venv\Scripts\python.exe -c "from OpenGL.GL import *; print('OK')"
+
+
+
+
+
+Game run command
+
+python Game.py
+
+venv\Scripts\python.exe Game.py
